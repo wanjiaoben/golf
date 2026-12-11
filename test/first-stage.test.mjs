@@ -1,0 +1,47 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const root = new URL('../', import.meta.url);
+const source = fs.readFileSync(new URL('assets/ui-language-resolver.js', root), 'utf8');
+const {resolveUiLanguage:resolve, normalizeUiLanguage:normalize} = await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'));
+const data = JSON.parse(fs.readFileSync(new URL('content/first-stage.json', root),'utf8'));
+const routes = ['', 'courses/', 'short-course/', 'practice/', 'shops/', 'lessons/'];
+test('existing shared resolver remains unchanged', () => {
+ assert.equal(crypto.createHash('sha256').update(source).digest('hex'), 'af8302397a6bbccee845d1755e3a63a19524095c2b4ddd3de31132de70508e28');
+});
+test('language priority, mapping, six-language extension and storage failure', () => {
+ const storage = {getItem:()=> 'zh-TW'};
+ assert.equal(resolve({storage,url:'https://example.com/?lang=ja',languages:['en'],allowSix:true}),'zh-tw');
+ assert.equal(resolve({storage:null,url:'https://example.com/?ui=ja',languages:['zh'],allowSix:true}),'ja');
+ for (const tag of ['zh-TW','ZH-hant-HK','zh-HK','zh-MO-x']) assert.equal(normalize(tag),'zh-tw');
+ for (const tag of ['zh','ZH-CN-x','zh-Hans','zh-SG']) assert.equal(normalize(tag),'zh');
+ for (const tag of ['ja','ko','th','fr','de','en-US']) assert.equal(normalize(tag),'en');
+ for (const tag of ['ja','ko','th']) assert.equal(normalize(tag,{allowSix:true}),tag);
+ assert.equal(resolve({storage:null,url:'https://example.com/',languages:['fr','zh']}),'en');
+ assert.equal(resolve({storage:{getItem(){throw Error('denied')}},url:'https://example.com/?lang=ko',languages:['en'],allowSix:true}),'ko');
+});
+test('one resolver, no direct browser-language reads elsewhere', () => {
+ const js = fs.readFileSync(new URL('assets/site.js',root),'utf8');
+ assert.match(js,/import.*ui-language-resolver/);
+ assert.doesNotMatch(js,/navigator\.languages?|getItem\(/);
+ for (const r of routes) assert.doesNotMatch(fs.readFileSync(new URL(r+'index.html',root),'utf8'),/navigator\.languages?|localStorage/);
+});
+test('six locales are complete; no placeholder, fake purchase or WeChat links; all local references exist', () => {
+ assert.equal(data.sourceLocale,'zh');
+ for (const [key,values] of Object.entries(data.strings)) for (const l of data.locales) assert.ok(values[l]?.trim(),`${key}:${l}`);
+ for (const r of routes) {
+  const html=fs.readFileSync(new URL(r+'index.html',root),'utf8');
+  assert.doesNotMatch(html,/placeholder|weixin:|wechat|Amazon|Buy PDF|Get the Guide|Coral Links|<img\b/i);
+  assert.match(html,/href="https:\/\/wa.me\/817089523968"/);
+  assert.match(html,/href="mailto:info@nice.okinawa"/);
+  assert.match(html,/reserve.accordiagolf.com\/golfCourse\/okinawa\/palmhills\/detail/);
+  assert.match(html,/www.belle-co.com\/belbeach\//);
+  for(const match of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
+   if (/^(https?:|mailto:)/.test(match[1])) continue;
+   assert.ok(fs.existsSync(new URL(r+match[1],root)),`${r} ${match[1]}`);
+  }
+  for(const match of html.matchAll(/<[^>]+data-en="[^>]+>/g)) for(const attr of ['zh','zhtw','en','ja','ko','th']) assert.match(match[0],new RegExp('data-'+attr+'="[^"]+"'));
+ }
+});
