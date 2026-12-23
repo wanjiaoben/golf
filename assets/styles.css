@@ -640,3 +640,4 @@ section[id] { scroll-margin-top: 85px; }
  .site-footer { padding-bottom: 60px; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .btn { transition:none; } }
+.services-note { margin-top: 20px; }
