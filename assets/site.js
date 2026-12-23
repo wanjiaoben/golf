@@ -1,7 +1,7 @@
-import { resolveUiLanguage, setUiLanguage } from './ui-language-resolver.js';
+import { resolveGolfLanguage, setGolfLanguage, GOLF_LANGUAGES } from './golf-languages.js';
 
 const select = document.getElementById('language');
-const supported = ['en', 'zh', 'zh-tw', 'ja', 'ko', 'th'];
+const supported = GOLF_LANGUAGES;
 function render(language) {
   const lang = supported.includes(language) ? language : 'en';
   const attr = 'data-' + (lang === 'zh-tw' ? 'zhtw' : lang);
@@ -16,10 +16,10 @@ function render(language) {
   document.querySelector('meta[property="og:description"]').content = description;
   document.querySelector('meta[property="og:title"]').content = document.title;
 }
-try { render(resolveUiLanguage({ allowSix: true })); } catch (_) { render('en'); }
+try { render(resolveGolfLanguage()); } catch (_) { render('en'); }
 select.addEventListener('change', () => {
   const lang = select.value;
-  try { setUiLanguage(lang, { allowSix: true }); } catch (_) {}
+  try { setGolfLanguage(lang); } catch (_) {}
   render(lang);
 });
 const nav = document.querySelector('.nav');

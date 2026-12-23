@@ -6,7 +6,14 @@
     "en",
     "ja",
     "ko",
-    "th"
+    "th",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "da"
   ],
   "strings": {
     "brand": {
@@ -15,7 +22,14 @@
       "en": "Okinawa Golf Guide",
       "ja": "沖縄ゴルフガイド",
       "ko": "오키나와 골프 가이드",
-      "th": "คู่มือกอล์ฟโอกินาว่า"
+      "th": "คู่มือกอล์ฟโอกินาว่า",
+      "de": "Okinawa Golf Guide",
+      "fr": "Guide de golf d'Okinawa",
+      "es": "Guía de golf de Okinawa",
+      "it": "Guida al golf di Okinawa",
+      "pt": "Guia de golfe de Okinawa",
+      "nl": "Okinawa Golf Guide",
+      "da": "Okinawa Golf Guide"
     },
     "home": {
       "zh": "首页",
@@ -23,7 +37,14 @@
       "en": "Home",
       "ja": "ホーム",
       "ko": "홈",
-      "th": "หน้าแรก"
+      "th": "หน้าแรก",
+      "de": "Startseite",
+      "fr": "Accueil",
+      "es": "Inicio",
+      "it": "Home",
+      "pt": "Início",
+      "nl": "Home",
+      "da": "Forside"
     },
     "courses": {
       "zh": "球场",
@@ -31,7 +52,14 @@
       "en": "Courses",
       "ja": "ゴルフ場",
       "ko": "골프장",
-      "th": "สนามกอล์ฟ"
+      "th": "สนามกอล์ฟ",
+      "de": "Golfplätze",
+      "fr": "Parcours",
+      "es": "Campos",
+      "it": "Campi",
+      "pt": "Campos",
+      "nl": "Banen",
+      "da": "Baner"
     },
     "short-course": {
       "zh": "短场",
@@ -39,7 +67,14 @@
       "en": "Short courses",
       "ja": "ショートコース",
       "ko": "쇼트 코스",
-      "th": "สนามกอล์ฟระยะสั้น"
+      "th": "สนามกอล์ฟระยะสั้น",
+      "de": "Kurzplätze",
+      "fr": "Parcours courts",
+      "es": "Campos cortos",
+      "it": "Campi corti",
+      "pt": "Campos curtos",
+      "nl": "Korte banen",
+      "da": "Korte baner"
     },
     "practice": {
       "zh": "练习",
@@ -47,7 +82,14 @@
       "en": "Practice",
       "ja": "練習",
       "ko": "연습",
-      "th": "การฝึกซ้อม"
+      "th": "การฝึกซ้อม",
+      "de": "Übungsanlagen",
+      "fr": "Entraînement",
+      "es": "Práctica",
+      "it": "Campo pratica",
+      "pt": "Treino",
+      "nl": "Oefenen",
+      "da": "Træning"
     },
     "shops": {
       "zh": "球具",
@@ -55,7 +97,14 @@
       "en": "Equipment",
       "ja": "ゴルフ用品",
       "ko": "골프용품",
-      "th": "อุปกรณ์กอล์ฟ"
+      "th": "อุปกรณ์กอล์ฟ",
+      "de": "Ausrüstung",
+      "fr": "Équipement",
+      "es": "Equipo",
+      "it": "Attrezzatura",
+      "pt": "Equipamento",
+      "nl": "Uitrusting",
+      "da": "Udstyr"
     },
     "lessons": {
       "zh": "教学",
@@ -63,7 +112,14 @@
       "en": "Lessons",
       "ja": "レッスン",
       "ko": "레슨",
-      "th": "บทเรียนกอล์ฟ"
+      "th": "บทเรียนกอล์ฟ",
+      "de": "Unterricht",
+      "fr": "Cours",
+      "es": "Clases",
+      "it": "Lezioni",
+      "pt": "Aulas",
+      "nl": "Lessen",
+      "da": "Undervisning"
     },
     "contact": {
       "zh": "咨询行程",
@@ -71,7 +127,14 @@
       "en": "Ask about your trip",
       "ja": "旅のご相談",
       "ko": "여행 문의",
-      "th": "สอบถามเรื่องทริป"
+      "th": "สอบถามเรื่องทริป",
+      "de": "Fragen zu Ihrer Reise",
+      "fr": "Posez vos questions sur votre voyage",
+      "es": "Consulte sobre su viaje",
+      "it": "Chiedete informazioni sul viaggio",
+      "pt": "Pergunte sobre a sua viagem",
+      "nl": "Stel uw vraag over uw reis",
+      "da": "Spørg om din rejse"
     },
     "menu": {
       "zh": "菜单",
@@ -79,7 +142,14 @@
       "en": "Menu",
       "ja": "メニュー",
       "ko": "메뉴",
-      "th": "เมนู"
+      "th": "เมนู",
+      "de": "Menü",
+      "fr": "Menu",
+      "es": "Menú",
+      "it": "Menu",
+      "pt": "Menu",
+      "nl": "Menu",
+      "da": "Menu"
     },
     "language": {
       "zh": "语言",
@@ -87,7 +157,14 @@
       "en": "Language",
       "ja": "言語",
       "ko": "언어",
-      "th": "ภาษา"
+      "th": "ภาษา",
+      "de": "Sprache",
+      "fr": "Langue",
+      "es": "Idioma",
+      "it": "Lingua",
+      "pt": "Idioma",
+      "nl": "Taal",
+      "da": "Sprog"
     },
     "headline": {
       "zh": "从一场冲绳高尔夫开始",
@@ -95,7 +172,14 @@
       "en": "Your Okinawa golf trip starts here",
       "ja": "沖縄で、ゴルフの旅を。",
       "ko": "오키나와 골프 여행의 시작",
-      "th": "เริ่มต้นทริปกอล์ฟที่โอกินาว่า"
+      "th": "เริ่มต้นทริปกอล์ฟที่โอกินาว่า",
+      "de": "Ihre Golfreise nach Okinawa beginnt hier",
+      "fr": "Votre voyage de golf à Okinawa commence ici",
+      "es": "Su viaje de golf a Okinawa empieza aquí",
+      "it": "Il vostro viaggio di golf a Okinawa inizia qui",
+      "pt": "A sua viagem de golfe a Okinawa começa aqui",
+      "nl": "Uw golfreis naar Okinawa begint hier",
+      "da": "Din golfrejse til Okinawa begynder her"
     },
     "intro": {
       "zh": "查看球场官网，整理日期、人数和交通需求。需要协助时，可通过 WhatsApp 或邮件向我们咨询。",
@@ -103,7 +187,14 @@
       "en": "Explore official course websites and plan your dates, group size and transport. Contact us by WhatsApp or email if you need help.",
       "ja": "ゴルフ場の公式サイトを確認し、日程・人数・移動手段を整理しましょう。ご相談は WhatsApp またはメールで承ります。",
       "ko": "골프장 공식 사이트를 확인하고 날짜, 인원, 이동 수단을 계획해 보세요. 도움이 필요하시면 WhatsApp이나 이메일로 문의해 주세요.",
-      "th": "ดูเว็บไซต์ทางการของสนามกอล์ฟ แล้ววางแผนวันเดินทาง จำนวนผู้เล่น และการเดินทาง หากต้องการความช่วยเหลือ ติดต่อเราทาง WhatsApp หรืออีเมลได้"
+      "th": "ดูเว็บไซต์ทางการของสนามกอล์ฟ แล้ววางแผนวันเดินทาง จำนวนผู้เล่น และการเดินทาง หากต้องการความช่วยเหลือ ติดต่อเราทาง WhatsApp หรืออีเมลได้",
+      "de": "Sehen Sie sich die offiziellen Websites der Golfplätze an und planen Sie Termine, Gruppengröße und Transport. Kontaktieren Sie uns bei Bedarf per WhatsApp oder E-Mail.",
+      "fr": "Consultez les sites officiels des parcours et planifiez vos dates, la taille de votre groupe et vos transports. Contactez-nous par WhatsApp ou par e-mail si vous avez besoin d'aide.",
+      "es": "Explore los sitios web oficiales de los campos y planifique sus fechas, el tamaño del grupo y el transporte. Contáctenos por WhatsApp o correo electrónico si necesita ayuda.",
+      "it": "Consultate i siti ufficiali dei campi e pianificate date, numero di partecipanti e trasporti. Contattateci via WhatsApp o e-mail se avete bisogno di aiuto.",
+      "pt": "Explore os sites oficiais dos campos e planeie as datas, o tamanho do grupo e o transporte. Contacte-nos por WhatsApp ou e-mail se precisar de ajuda.",
+      "nl": "Bekijk de officiële websites van de banen en plan uw data, groepsgrootte en vervoer. Neem contact met ons op via WhatsApp of e-mail als u hulp nodig heeft.",
+      "da": "Se banernes officielle hjemmesider, og planlæg datoer, gruppestørrelse og transport. Kontakt os via WhatsApp eller e-mail, hvis du har brug for hjælp."
     },
     "courseIntro": {
       "zh": "先了解球场，再向运营方确认日期、价格和预约条件。",
@@ -111,7 +202,14 @@
       "en": "Get to know the courses, then confirm dates, prices and booking conditions with each operator.",
       "ja": "まずはゴルフ場を調べ、日程・料金・予約条件を各運営者に確認しましょう。",
       "ko": "골프장을 살펴본 뒤 날짜, 요금, 예약 조건을 각 운영사에 확인하세요.",
-      "th": "ทำความรู้จักสนามกอล์ฟ แล้วตรวจสอบวันเล่น ราคา และเงื่อนไขการจองกับผู้ให้บริการแต่ละแห่ง"
+      "th": "ทำความรู้จักสนามกอล์ฟ แล้วตรวจสอบวันเล่น ราคา และเงื่อนไขการจองกับผู้ให้บริการแต่ละแห่ง",
+      "de": "Lernen Sie die Golfplätze kennen und bestätigen Sie dann Termine, Preise und Buchungsbedingungen beim jeweiligen Betreiber.",
+      "fr": "Découvrez les parcours, puis confirmez les dates, les prix et les conditions de réservation auprès de chaque exploitant.",
+      "es": "Conozca los campos y luego confirme las fechas, los precios y las condiciones de reserva con cada operador.",
+      "it": "Conoscete i campi, poi confermate date, prezzi e condizioni di prenotazione con ciascun operatore.",
+      "pt": "Conheça os campos e depois confirme datas, preços e condições de reserva com cada operador.",
+      "nl": "Leer de banen kennen en bevestig daarna data, prijzen en boekingsvoorwaarden bij elke exploitant.",
+      "da": "Lær banerne at kende, og bekræft derefter datoer, priser og bookingbetingelser hos hver operatør."
     },
     "shortIntro": {
       "zh": "想安排短时间打球？咨询时请说明日期、同行人数和打球经验，我们会根据具体需求确认可行安排。",
@@ -119,7 +217,14 @@
       "en": "Planning a shorter round? Tell us your dates, group size and playing experience so we can check possible arrangements.",
       "ja": "短時間でゴルフを楽しみたい方は、日程・人数・ゴルフ経験をお知らせください。ご希望に沿って手配の可否を確認します。",
       "ko": "짧은 라운드를 원하시나요? 날짜, 인원, 골프 경험을 알려주시면 가능한 일정을 확인하겠습니다.",
-      "th": "อยากเล่นกอล์ฟแบบใช้เวลาไม่นานใช่ไหม? แจ้งวันเดินทาง จำนวนผู้เล่น และประสบการณ์ เพื่อให้เราตรวจสอบแนวทางจัดทริปที่เป็นไปได้"
+      "th": "อยากเล่นกอล์ฟแบบใช้เวลาไม่นานใช่ไหม? แจ้งวันเดินทาง จำนวนผู้เล่น และประสบการณ์ เพื่อให้เราตรวจสอบแนวทางจัดทริปที่เป็นไปได้",
+      "de": "Planen Sie eine kürzere Runde? Nennen Sie uns Ihre Termine, Gruppengröße und Spielerfahrung, damit wir mögliche Arrangements prüfen können.",
+      "fr": "Vous prévoyez un parcours plus court ? Indiquez-nous vos dates, la taille de votre groupe et votre expérience de jeu afin que nous puissions vérifier les possibilités.",
+      "es": "¿Planea una ronda más corta? Díganos sus fechas, el tamaño del grupo y su experiencia de juego para que podamos comprobar los arreglos posibles.",
+      "it": "State pianificando un giro più breve? Diteci date, numero di partecipanti ed esperienza di gioco, così potremo verificare le possibili soluzioni.",
+      "pt": "Está a planear uma volta mais curta? Diga-nos as datas, o tamanho do grupo e a sua experiência de jogo para podermos verificar os arranjos possíveis.",
+      "nl": "Plant u een kortere ronde? Vertel ons uw data, groepsgrootte en speelervaring, zodat wij de mogelijkheden kunnen controleren.",
+      "da": "Planlægger du en kortere runde? Fortæl os dine datoer, gruppestørrelse og spillererfaring, så vi kan undersøge mulighederne."
     },
     "practiceIntro": {
       "zh": "寻找练习场或室内练习地点？请说明住宿区域、日期及是否需要租杆，具体设施与营业情况需逐一确认。",
@@ -127,7 +232,14 @@
       "en": "Looking for a driving range or indoor practice? Tell us where you are staying, your dates and whether you need rental clubs. Facilities and opening times need individual confirmation.",
       "ja": "練習場や屋内練習施設をお探しですか。宿泊エリア・日程・レンタルクラブの要否をお知らせください。設備や営業状況は個別に確認が必要です。",
       "ko": "연습장이나 실내 연습 시설을 찾으시나요? 숙소 지역, 날짜, 클럽 대여 필요 여부를 알려주세요. 시설과 영업시간은 개별 확인이 필요합니다.",
-      "th": "กำลังหาสนามไดรฟ์หรือสถานที่ฝึกซ้อมในร่มอยู่หรือไม่? แจ้งย่านที่พัก วันที่ และความต้องการเช่าไม้กอล์ฟ สิ่งอำนวยความสะดวกและเวลาเปิดให้บริการต้องตรวจสอบเป็นรายแห่ง"
+      "th": "กำลังหาสนามไดรฟ์หรือสถานที่ฝึกซ้อมในร่มอยู่หรือไม่? แจ้งย่านที่พัก วันที่ และความต้องการเช่าไม้กอล์ฟ สิ่งอำนวยความสะดวกและเวลาเปิดให้บริการต้องตรวจสอบเป็นรายแห่ง",
+      "de": "Suchen Sie eine Driving Range oder eine Indoor-Übungsanlage? Nennen Sie uns Ihren Aufenthaltsort, Ihre Termine und ob Sie Leihschläger benötigen. Anlagen und Öffnungszeiten müssen einzeln bestätigt werden.",
+      "fr": "Vous cherchez un practice ou un entraînement en intérieur ? Indiquez-nous votre lieu de séjour, vos dates et si vous avez besoin de clubs de location. Les installations et les horaires d'ouverture doivent être confirmés individuellement.",
+      "es": "¿Busca un campo de práctica o práctica en interiores? Díganos dónde se aloja, sus fechas y si necesita palos de alquiler. Las instalaciones y los horarios deben confirmarse individualmente.",
+      "it": "Cercate un campo pratica o un allenamento al coperto? Diteci dove alloggiate, le vostre date e se avete bisogno di mazze a noleggio. Strutture e orari di apertura vanno confermati singolarmente.",
+      "pt": "Procura um campo de treino ou treino em recinto coberto? Diga-nos onde está hospedado, as suas datas e se precisa de tacos de aluguer. As instalações e os horários de funcionamento precisam de confirmação individual.",
+      "nl": "Zoekt u een driving range of indoor oefenfaciliteit? Vertel ons waar u verblijft, uw data en of u huurclubs nodig heeft. Faciliteiten en openingstijden moeten afzonderlijk worden bevestigd.",
+      "da": "Leder du efter en driving range eller indendørs træning? Fortæl os, hvor du bor, dine datoer, og om du har brug for lejekøller. Faciliteter og åbningstider skal bekræftes enkeltvis."
     },
     "shopsIntro": {
       "zh": "计划购买球杆或配件？请说明所需类型、预算和住宿区域。库存、价格及二手球具状况以店铺确认为准。",
@@ -135,7 +247,14 @@
       "en": "Shopping for clubs or accessories? Tell us what you need, your budget and where you are staying. Stock, prices and the condition of used equipment must be confirmed with the shop.",
       "ja": "クラブや用品をお探しの方は、ご希望の商品・予算・宿泊エリアをお知らせください。在庫・価格・中古品の状態は店舗への確認が必要です。",
       "ko": "클럽이나 용품을 구매할 계획이신가요? 필요한 품목, 예산, 숙소 지역을 알려주세요. 재고, 가격, 중고 용품 상태는 매장에 확인해야 합니다.",
-      "th": "วางแผนซื้อไม้กอล์ฟหรืออุปกรณ์เสริมอยู่หรือไม่? แจ้งประเภทสินค้า งบประมาณ และย่านที่พัก สต็อก ราคา และสภาพอุปกรณ์มือสองต้องยืนยันกับร้านค้า"
+      "th": "วางแผนซื้อไม้กอล์ฟหรืออุปกรณ์เสริมอยู่หรือไม่? แจ้งประเภทสินค้า งบประมาณ และย่านที่พัก สต็อก ราคา และสภาพอุปกรณ์มือสองต้องยืนยันกับร้านค้า",
+      "de": "Suchen Sie Schläger oder Zubehör? Nennen Sie uns Ihren Bedarf, Ihr Budget und Ihren Aufenthaltsort. Bestand, Preise und Zustand gebrauchter Ausrüstung müssen mit dem Geschäft bestätigt werden.",
+      "fr": "Vous cherchez des clubs ou des accessoires ? Indiquez-nous vos besoins, votre budget et votre lieu de séjour. Le stock, les prix et l'état du matériel d'occasion doivent être confirmés auprès du magasin.",
+      "es": "¿Busca palos o accesorios? Díganos qué necesita, su presupuesto y dónde se aloja. El stock, los precios y el estado del equipo usado deben confirmarse con la tienda.",
+      "it": "Cercate mazze o accessori? Diteci di cosa avete bisogno, il vostro budget e dove alloggiate. Disponibilità, prezzi e condizioni dell'attrezzatura usata vanno confermati con il negozio.",
+      "pt": "Procura tacos ou acessórios? Diga-nos o que precisa, o seu orçamento e onde está hospedado. O stock, os preços e o estado do equipamento usado devem ser confirmados com a loja.",
+      "nl": "Zoekt u clubs of accessoires? Vertel ons wat u nodig heeft, uw budget en waar u verblijft. Voorraad, prijzen en de staat van gebruikte uitrusting moeten bij de winkel worden bevestigd.",
+      "da": "Leder du efter køller eller tilbehør? Fortæl os, hvad du har brug for, dit budget, og hvor du bor. Lager, priser og brugt udstyrs stand skal bekræftes hos butikken."
     },
     "lessonsIntro": {
       "zh": "希望在旅行中练习或上课？请说明打球经验、希望使用的语言、日期和人数。教练、地点和费用需确认后才能安排。",
@@ -143,7 +262,14 @@
       "en": "Interested in practice or lessons during your trip? Tell us your experience, preferred language, dates and group size. An instructor, location and fees must be confirmed before arrangements can be made.",
       "ja": "旅行中の練習やレッスンをご希望の方は、ゴルフ経験・希望言語・日程・人数をお知らせください。講師・場所・料金の確認後に手配の可否をご案内します。",
       "ko": "여행 중 연습이나 레슨을 원하시나요? 골프 경험, 희망 언어, 날짜, 인원을 알려주세요. 강사, 장소, 비용을 확인한 후 진행 가능 여부를 안내합니다.",
-      "th": "สนใจฝึกซ้อมหรือเรียนกอล์ฟระหว่างทริปหรือไม่? แจ้งประสบการณ์ ภาษาที่ต้องการ วันที่ และจำนวนผู้เรียน ต้องยืนยันผู้สอน สถานที่ และค่าใช้จ่ายก่อนจัดบริการ"
+      "th": "สนใจฝึกซ้อมหรือเรียนกอล์ฟระหว่างทริปหรือไม่? แจ้งประสบการณ์ ภาษาที่ต้องการ วันที่ และจำนวนผู้เรียน ต้องยืนยันผู้สอน สถานที่ และค่าใช้จ่ายก่อนจัดบริการ",
+      "de": "Interessieren Sie sich für Übung oder Unterricht während Ihrer Reise? Nennen Sie uns Ihre Erfahrung, bevorzugte Sprache, Termine und Gruppengröße. Lehrer, Ort und Gebühren müssen bestätigt werden, bevor Arrangements getroffen werden können.",
+      "fr": "Vous êtes intéressé par un entraînement ou des cours pendant votre voyage ? Indiquez-nous votre expérience, la langue souhaitée, vos dates et la taille de votre groupe. L'instructeur, le lieu et les tarifs doivent être confirmés avant tout arrangement.",
+      "es": "¿Le interesa practicar o tomar clases durante su viaje? Díganos su experiencia, idioma preferido, fechas y tamaño del grupo. El instructor, el lugar y las tarifas deben confirmarse antes de hacer los arreglos.",
+      "it": "Siete interessati ad allenamento o lezioni durante il viaggio? Diteci la vostra esperienza, la lingua preferita, le date e il numero di partecipanti. Istruttore, luogo e tariffe devono essere confermati prima di poter organizzare.",
+      "pt": "Tem interesse em treino ou aulas durante a viagem? Diga-nos a sua experiência, idioma preferido, datas e tamanho do grupo. O instrutor, o local e as taxas devem ser confirmados antes de se poderem fazer os arranjos.",
+      "nl": "Heeft u interesse in oefenen of lessen tijdens uw reis? Vertel ons uw ervaring, voorkeurstaal, data en groepsgrootte. Een instructeur, locatie en tarieven moeten worden bevestigd voordat er iets kan worden geregeld.",
+      "da": "Er du interesseret i træning eller undervisning under din rejse? Fortæl os om din erfaring, foretrukne sprog, datoer og gruppestørrelse. Instruktør, sted og priser skal bekræftes, før der kan arrangeres noget."
     },
     "explore": {
       "zh": "查看球场官网",
@@ -151,7 +277,14 @@
       "en": "Explore official course sites",
       "ja": "公式サイトを見る",
       "ko": "골프장 공식 사이트 보기",
-      "th": "ดูเว็บไซต์ทางการของสนาม"
+      "th": "ดูเว็บไซต์ทางการของสนาม",
+      "de": "Offizielle Websites der Golfplätze ansehen",
+      "fr": "Découvrez les sites officiels des parcours",
+      "es": "Explore los sitios oficiales de los campos",
+      "it": "Esplorate i siti ufficiali dei campi",
+      "pt": "Explore os sites oficiais dos campos",
+      "nl": "Bekijk de officiële websites van de banen",
+      "da": "Se banernes officielle hjemmesider"
     },
     "featured": {
       "zh": "从球场官网开始了解",
@@ -159,7 +292,14 @@
       "en": "Start with the official course websites",
       "ja": "公式情報からゴルフ場を探す",
       "ko": "공식 사이트에서 골프장 알아보기",
-      "th": "เริ่มหาข้อมูลจากเว็บไซต์ทางการ"
+      "th": "เริ่มหาข้อมูลจากเว็บไซต์ทางการ",
+      "de": "Beginnen Sie mit den offiziellen Websites der Golfplätze",
+      "fr": "Commencez par les sites officiels des parcours",
+      "es": "Empiece por los sitios web oficiales de los campos",
+      "it": "Iniziate dai siti ufficiali dei campi",
+      "pt": "Comece pelos sites oficiais dos campos",
+      "nl": "Begin met de officiële websites van de banen",
+      "da": "Start med banernes officielle hjemmesider"
     },
     "sourceNote": {
       "zh": "以下为球场官方信息入口，不代表本站与球场有合作关系。空位、费用、租杆和预约条件请以球场最新答复为准。",
@@ -167,7 +307,14 @@
       "en": "These links lead to official course information and do not imply a partnership with us. Confirm availability, fees, club rental and booking conditions directly with the course.",
       "ja": "以下は各ゴルフ場の公式情報へのリンクで、当サイトとの提携を示すものではありません。空き状況・料金・クラブレンタル・予約条件は各ゴルフ場にご確認ください。",
       "ko": "아래 링크는 골프장의 공식 정보이며 당사와의 제휴를 의미하지 않습니다. 예약 가능 여부, 요금, 클럽 대여, 예약 조건은 해당 골프장에 직접 확인해 주세요.",
-      "th": "ลิงก์เหล่านี้นำไปยังข้อมูลทางการของสนาม และไม่ได้หมายความว่าเราเป็นพันธมิตรกัน โปรดยืนยันเวลาว่าง ค่าบริการ การเช่าไม้กอล์ฟ และเงื่อนไขการจองกับสนามโดยตรง"
+      "th": "ลิงก์เหล่านี้นำไปยังข้อมูลทางการของสนาม และไม่ได้หมายความว่าเราเป็นพันธมิตรกัน โปรดยืนยันเวลาว่าง ค่าบริการ การเช่าไม้กอล์ฟ และเงื่อนไขการจองกับสนามโดยตรง",
+      "de": "Diese Links führen zu offiziellen Informationen der Golfplätze und bedeuten keine Partnerschaft mit uns. Bestätigen Sie Verfügbarkeit, Gebühren, Schlägerverleih und Buchungsbedingungen direkt beim Golfplatz.",
+      "fr": "Ces liens mènent aux informations officielles des parcours et n'impliquent aucun partenariat avec nous. Confirmez la disponibilité, les tarifs, la location de clubs et les conditions de réservation directement auprès du parcours.",
+      "es": "Estos enlaces llevan a la información oficial de los campos y no implican una asociación con nosotros. Confirme la disponibilidad, las tarifas, el alquiler de palos y las condiciones de reserva directamente con el campo.",
+      "it": "Questi link portano alle informazioni ufficiali dei campi e non implicano una partnership con noi. Confermate disponibilità, tariffe, noleggio mazze e condizioni di prenotazione direttamente con il campo.",
+      "pt": "Estes links levam às informações oficiais dos campos e não implicam uma parceria connosco. Confirme a disponibilidade, as taxas, o aluguer de tacos e as condições de reserva diretamente com o campo.",
+      "nl": "Deze links leiden naar officiële informatie van de banen en betekenen geen partnerschap met ons. Bevestig beschikbaarheid, tarieven, clubhuur en boekingsvoorwaarden rechtstreeks bij de baan.",
+      "da": "Disse links fører til banernes officielle oplysninger og betyder ikke et partnerskab med os. Bekræft tilgængelighed, priser, kølleudlejning og bookingbetingelser direkte hos banen."
     },
     "south": {
       "zh": "冲绳本岛南部 · 糸满市",
@@ -175,7 +322,14 @@
       "en": "Southern Okinawa Island · Itoman",
       "ja": "沖縄本島南部・糸満市",
       "ko": "오키나와 본섬 남부 · 이토만시",
-      "th": "ตอนใต้ของเกาะโอกินาว่า · เมืองอิโตมัน"
+      "th": "ตอนใต้ของเกาะโอกินาว่า · เมืองอิโตมัน",
+      "de": "Süden der Insel Okinawa · Itoman",
+      "fr": "Sud de l'île d'Okinawa · Itoman",
+      "es": "Sur de la isla de Okinawa · Itoman",
+      "it": "Sud dell'isola di Okinawa · Itoman",
+      "pt": "Sul da ilha de Okinawa · Itoman",
+      "nl": "Zuiden van het eiland Okinawa · Itoman",
+      "da": "Den sydlige del af Okinawa-øen · Itoman"
     },
     "north": {
       "zh": "冲绳本岛北部 · 本部町",
@@ -183,7 +337,14 @@
       "en": "Northern Okinawa Island · Motobu",
       "ja": "沖縄本島北部・本部町",
       "ko": "오키나와 본섬 북부 · 모토부정",
-      "th": "ตอนเหนือของเกาะโอกินาว่า · เมืองโมโตบุ"
+      "th": "ตอนเหนือของเกาะโอกินาว่า · เมืองโมโตบุ",
+      "de": "Norden der Insel Okinawa · Motobu",
+      "fr": "Nord de l'île d'Okinawa · Motobu",
+      "es": "Norte de la isla de Okinawa · Motobu",
+      "it": "Nord dell'isola di Okinawa · Motobu",
+      "pt": "Norte da ilha de Okinawa · Motobu",
+      "nl": "Noorden van het eiland Okinawa · Motobu",
+      "da": "Den nordlige del af Okinawa-øen · Motobu"
     },
     "official": {
       "zh": "球场官方网站 ↗",
@@ -191,7 +352,14 @@
       "en": "Official course website ↗",
       "ja": "ゴルフ場公式サイト ↗",
       "ko": "골프장 공식 사이트 ↗",
-      "th": "เว็บไซต์ทางการของสนาม ↗"
+      "th": "เว็บไซต์ทางการของสนาม ↗",
+      "de": "Offizielle Website des Golfplatzes ↗",
+      "fr": "Site officiel du parcours ↗",
+      "es": "Sitio web oficial del campo ↗",
+      "it": "Sito ufficiale del campo ↗",
+      "pt": "Site oficial do campo ↗",
+      "nl": "Officiële website van de baan ↗",
+      "da": "Banens officielle hjemmeside ↗"
     },
     "prepare": {
       "zh": "咨询前，准备这些信息",
@@ -199,7 +367,14 @@
       "en": "A few details help us plan with you",
       "ja": "ご相談の前に",
       "ko": "문의 전에 준비할 정보",
-      "th": "ข้อมูลที่ควรเตรียมก่อนสอบถาม"
+      "th": "ข้อมูลที่ควรเตรียมก่อนสอบถาม",
+      "de": "Ein paar Angaben helfen uns, mit Ihnen zu planen",
+      "fr": "Quelques détails nous aident à planifier avec vous",
+      "es": "Algunos detalles nos ayudan a planificar con usted",
+      "it": "Alcuni dettagli ci aiutano a pianificare con voi",
+      "pt": "Alguns detalhes ajudam-nos a planear consigo",
+      "nl": "Enkele gegevens helpen ons om met u te plannen",
+      "da": "Nogle få oplysninger hjælper os med at planlægge sammen med dig"
     },
     "dates": {
       "zh": "日期与人数",
@@ -207,7 +382,14 @@
       "en": "Dates & players",
       "ja": "日程と人数",
       "ko": "날짜와 인원",
-      "th": "วันที่และจำนวนผู้เล่น"
+      "th": "วันที่และจำนวนผู้เล่น",
+      "de": "Termine & Spieler",
+      "fr": "Dates et joueurs",
+      "es": "Fechas y jugadores",
+      "it": "Date e giocatori",
+      "pt": "Datas e jogadores",
+      "nl": "Data & spelers",
+      "da": "Datoer & spillere"
     },
     "datesText": {
       "zh": "预计打球日期、可调整日期、同行人数及经验。",
@@ -215,7 +397,14 @@
       "en": "Preferred dates, flexibility, number of players and playing experience.",
       "ja": "希望日・日程変更の可否・人数・ゴルフ経験。",
       "ko": "희망 날짜, 일정 조정 가능 여부, 인원, 골프 경험.",
-      "th": "วันที่ต้องการ ความยืดหยุ่นของวัน จำนวนผู้เล่น และประสบการณ์"
+      "th": "วันที่ต้องการ ความยืดหยุ่นของวัน จำนวนผู้เล่น และประสบการณ์",
+      "de": "Wunschtermine, Flexibilität, Anzahl der Spieler und Spielerfahrung.",
+      "fr": "Dates souhaitées, flexibilité, nombre de joueurs et expérience de jeu.",
+      "es": "Fechas preferidas, flexibilidad, número de jugadores y experiencia de juego.",
+      "it": "Date preferite, flessibilità, numero di giocatori ed esperienza di gioco.",
+      "pt": "Datas preferidas, flexibilidade, número de jogadores e experiência de jogo.",
+      "nl": "Voorkeursdata, flexibiliteit, aantal spelers en speelervaring.",
+      "da": "Ønskede datoer, fleksibilitet, antal spillere og spillererfaring."
     },
     "gear": {
       "zh": "球具与移动",
@@ -223,7 +412,14 @@
       "en": "Equipment & transport",
       "ja": "道具と移動手段",
       "ko": "장비와 이동 수단",
-      "th": "อุปกรณ์และการเดินทาง"
+      "th": "อุปกรณ์และการเดินทาง",
+      "de": "Ausrüstung & Transport",
+      "fr": "Équipement et transport",
+      "es": "Equipo y transporte",
+      "it": "Attrezzatura e trasporti",
+      "pt": "Equipamento e transporte",
+      "nl": "Uitrusting & vervoer",
+      "da": "Udstyr & transport"
     },
     "gearText": {
       "zh": "是否自带球杆、是否需要租杆、住宿区域及交通需求。",
@@ -231,7 +427,14 @@
       "en": "Whether you bring or rent clubs, your accommodation area and transport needs.",
       "ja": "クラブ持参・レンタルの希望、宿泊エリア、移動手段のご希望。",
       "ko": "클럽 지참 또는 대여 여부, 숙소 지역, 이동 수단 관련 요청.",
-      "th": "นำไม้กอล์ฟมาเองหรือต้องการเช่า ย่านที่พัก และความต้องการด้านการเดินทาง"
+      "th": "นำไม้กอล์ฟมาเองหรือต้องการเช่า ย่านที่พัก และความต้องการด้านการเดินทาง",
+      "de": "Ob Sie Schläger mitbringen oder mieten, Ihr Unterkunftsgebiet und Ihre Transportwünsche.",
+      "fr": "Si vous apportez ou louez des clubs, votre zone d'hébergement et vos besoins de transport.",
+      "es": "Si trae o alquila palos, su zona de alojamiento y sus necesidades de transporte.",
+      "it": "Se portate o noleggiate le mazze, la zona del vostro alloggio e le esigenze di trasporto.",
+      "pt": "Se traz ou aluga tacos, a zona do seu alojamento e as necessidades de transporte.",
+      "nl": "Of u clubs meebrengt of huurt, uw verblijfsgebied en vervoerswensen.",
+      "da": "Om du medbringer eller lejer køller, dit overnatningsområde og transportbehov."
     },
     "confirm": {
       "zh": "确认后再安排",
@@ -239,7 +442,14 @@
       "en": "Confirm before you commit",
       "ja": "確認してから手配",
       "ko": "확인 후 진행",
-      "th": "ยืนยันก่อนดำเนินการ"
+      "th": "ยืนยันก่อนดำเนินการ",
+      "de": "Bestätigen Sie, bevor Sie sich festlegen",
+      "fr": "Confirmez avant de vous engager",
+      "es": "Confirme antes de comprometerse",
+      "it": "Confermate prima di impegnarvi",
+      "pt": "Confirme antes de se comprometer",
+      "nl": "Bevestig voordat u zich vastlegt",
+      "da": "Bekræft, før du forpligter dig"
     },
     "confirmText": {
       "zh": "费用、空位、取消规则及语言支持，以具体服务方确认为准；咨询不等于预约成功。",
@@ -247,7 +457,14 @@
       "en": "Fees, availability, cancellation terms and language support depend on the provider. An enquiry is not a confirmed booking.",
       "ja": "料金・空き状況・キャンセル条件・言語対応は各提供者への確認が必要です。お問い合わせだけでは予約は確定しません。",
       "ko": "요금, 예약 가능 여부, 취소 규정, 언어 지원은 서비스 제공업체에 확인해야 합니다. 문의만으로 예약이 확정되지는 않습니다.",
-      "th": "ค่าบริการ เวลาว่าง เงื่อนไขการยกเลิก และภาษาที่ให้บริการขึ้นอยู่กับผู้ให้บริการ การสอบถามยังไม่ใช่การยืนยันการจอง"
+      "th": "ค่าบริการ เวลาว่าง เงื่อนไขการยกเลิก และภาษาที่ให้บริการขึ้นอยู่กับผู้ให้บริการ การสอบถามยังไม่ใช่การยืนยันการจอง",
+      "de": "Gebühren, Verfügbarkeit, Stornobedingungen und Sprachunterstützung hängen vom Anbieter ab. Eine Anfrage ist keine bestätigte Buchung.",
+      "fr": "Les tarifs, la disponibilité, les conditions d'annulation et l'assistance linguistique dépendent du prestataire. Une demande n'est pas une réservation confirmée.",
+      "es": "Las tarifas, la disponibilidad, las condiciones de cancelación y el apoyo lingüístico dependen del proveedor. Una consulta no es una reserva confirmada.",
+      "it": "Tariffe, disponibilità, condizioni di cancellazione e supporto linguistico dipendono dal fornitore. Una richiesta non è una prenotazione confermata.",
+      "pt": "As taxas, a disponibilidade, as condições de cancelamento e o apoio linguístico dependem do fornecedor. Um pedido de informações não é uma reserva confirmada.",
+      "nl": "Tarieven, beschikbaarheid, annuleringsvoorwaarden en taalondersteuning hangen af van de aanbieder. Een aanvraag is geen bevestigde boeking.",
+      "da": "Priser, tilgængelighed, afbestillingsbetingelser og sprogstøtte afhænger af udbyderen. En forespørgsel er ikke en bekræftet booking."
     },
     "contactTitle": {
       "zh": "告诉我们你的冲绳高尔夫计划",
@@ -255,7 +472,14 @@
       "en": "Tell us about your Okinawa golf plans",
       "ja": "沖縄ゴルフのご希望をお聞かせください",
       "ko": "오키나와 골프 계획을 알려주세요",
-      "th": "บอกเราเกี่ยวกับแผนกอล์ฟของคุณในโอกินาว่า"
+      "th": "บอกเราเกี่ยวกับแผนกอล์ฟของคุณในโอกินาว่า",
+      "de": "Erzählen Sie uns von Ihren Golfplänen in Okinawa",
+      "fr": "Parlez-nous de vos projets de golf à Okinawa",
+      "es": "Cuéntenos sus planes de golf en Okinawa",
+      "it": "Raccontateci i vostri piani di golf a Okinawa",
+      "pt": "Conte-nos os seus planos de golfe em Okinawa",
+      "nl": "Vertel ons over uw golfplannen in Okinawa",
+      "da": "Fortæl os om dine golfplaner i Okinawa"
     },
     "contactText": {
       "zh": "通过下方联系方式咨询行程、球场及交通需求。我们会先确认可提供的协助和具体条件。",
@@ -263,7 +487,14 @@
       "en": "Use the contacts below for questions about your itinerary, courses and transport. We will first confirm what help is available and the relevant conditions.",
       "ja": "日程・ゴルフ場・移動手段について、下記よりご相談ください。対応可能な内容と条件を確認してご案内します。",
       "ko": "아래 연락처로 일정, 골프장, 이동 수단에 대해 문의해 주세요. 제공 가능한 도움과 조건을 먼저 확인해 안내해 드립니다.",
-      "th": "ติดต่อเราด้านล่างเพื่อสอบถามเรื่องกำหนดการ สนามกอล์ฟ และการเดินทาง เราจะตรวจสอบความช่วยเหลือที่จัดให้ได้และเงื่อนไขที่เกี่ยวข้องก่อน"
+      "th": "ติดต่อเราด้านล่างเพื่อสอบถามเรื่องกำหนดการ สนามกอล์ฟ และการเดินทาง เราจะตรวจสอบความช่วยเหลือที่จัดให้ได้และเงื่อนไขที่เกี่ยวข้องก่อน",
+      "de": "Nutzen Sie die unten stehenden Kontaktmöglichkeiten für Fragen zu Ihrer Reiseplanung, zu Golfplätzen und zum Transport. Wir bestätigen zunächst, welche Hilfe möglich ist und welche Bedingungen gelten.",
+      "fr": "Utilisez les contacts ci-dessous pour vos questions sur votre itinéraire, les parcours et les transports. Nous confirmerons d'abord l'aide possible et les conditions applicables.",
+      "es": "Utilice los contactos siguientes para preguntas sobre su itinerario, los campos y el transporte. Primero confirmaremos qué ayuda es posible y las condiciones correspondientes.",
+      "it": "Usate i contatti qui sotto per domande sul vostro itinerario, sui campi e sui trasporti. Confermeremo prima quale aiuto è possibile e le condizioni applicabili.",
+      "pt": "Use os contactos abaixo para perguntas sobre o seu itinerário, os campos e o transporte. Confirmaremos primeiro que ajuda é possível e as condições aplicáveis.",
+      "nl": "Gebruik de onderstaande contactgegevens voor vragen over uw reisroute, banen en vervoer. Wij bevestigen eerst welke hulp mogelijk is en welke voorwaarden gelden.",
+      "da": "Brug kontaktmulighederne nedenfor til spørgsmål om din rejseplan, baner og transport. Vi bekræfter først, hvilken hjælp der er mulig, og de relevante betingelser."
     },
     "insurance": {
       "zh": "请自行购买适合行程的海外旅行保险。活动保险的有无、范围及现场安排，请向具体运营方确认；安全判断以运营方或教练为准。特殊情况请事先联系确认。",
@@ -271,7 +502,14 @@
       "en": "Arrange your own travel insurance. Confirm activity insurance and its coverage, along with on-site arrangements, with the provider. Safety decisions rest with the operator or instructor. Contact us in advance about special requirements.",
       "ja": "海外旅行保険はご自身でご加入ください。活動保険の有無・補償範囲・当日の運営は各提供者にご確認ください。安全上の判断は運営者・講師に従ってください。特別なご事情は事前にご相談ください。",
       "ko": "여행자보험은 직접 가입해 주세요. 활동 보험 가입 여부와 보장 범위, 현장 운영은 제공업체에 확인하세요. 안전 판단은 운영사 또는 강사의 지시에 따르며, 특별한 요청은 사전에 문의해 주세요.",
-      "th": "โปรดจัดทำประกันการเดินทางด้วยตนเอง ตรวจสอบว่ามีประกันกิจกรรมหรือไม่ ขอบเขตความคุ้มครอง และการดำเนินงานหน้างานกับผู้ให้บริการ การตัดสินใจด้านความปลอดภัยขึ้นอยู่กับผู้ดำเนินการหรือผู้สอน หากมีความต้องการพิเศษ โปรดสอบถามล่วงหน้า"
+      "th": "โปรดจัดทำประกันการเดินทางด้วยตนเอง ตรวจสอบว่ามีประกันกิจกรรมหรือไม่ ขอบเขตความคุ้มครอง และการดำเนินงานหน้างานกับผู้ให้บริการ การตัดสินใจด้านความปลอดภัยขึ้นอยู่กับผู้ดำเนินการหรือผู้สอน หากมีความต้องการพิเศษ โปรดสอบถามล่วงหน้า",
+      "de": "Schließen Sie Ihre eigene Reiseversicherung ab. Bestätigen Sie die Aktivitätsversicherung und ihren Umfang sowie die Arrangements vor Ort mit dem Anbieter. Sicherheitsentscheidungen liegen beim Betreiber oder Instruktor. Kontaktieren Sie uns im Voraus bei besonderen Anforderungen.",
+      "fr": "Souscrivez votre propre assurance voyage. Confirmez l'assurance activité et sa couverture, ainsi que les dispositions sur place, auprès du prestataire. Les décisions de sécurité relèvent de l'exploitant ou de l'instructeur. Contactez-nous à l'avance pour toute exigence particulière.",
+      "es": "Contrate su propio seguro de viaje. Confirme el seguro de la actividad y su cobertura, junto con los arreglos en el lugar, con el proveedor. Las decisiones de seguridad corresponden al operador o al instructor. Contáctenos con antelación si tiene requisitos especiales.",
+      "it": "Stipulate la vostra assicurazione di viaggio. Confermate con il fornitore l'assicurazione dell'attività e la sua copertura, insieme alle disposizioni in loco. Le decisioni sulla sicurezza spettano all'operatore o all'istruttore. Contattateci in anticipo per esigenze particolari.",
+      "pt": "Faça o seu próprio seguro de viagem. Confirme o seguro da atividade e a sua cobertura, bem como os arranjos no local, com o fornecedor. As decisões de segurança cabem ao operador ou instrutor. Contacte-nos com antecedência sobre requisitos especiais.",
+      "nl": "Regel uw eigen reisverzekering. Bevestig de activiteitenverzekering en de dekking ervan, samen met de regelingen ter plaatse, bij de aanbieder. Veiligheidsbeslissingen liggen bij de exploitant of instructeur. Neem vooraf contact met ons op over bijzondere wensen.",
+      "da": "Sørg selv for rejseforsikring. Bekræft aktivitetsforsikring og dens dækning samt arrangementer på stedet hos udbyderen. Sikkerhedsbeslutninger træffes af operatøren eller instruktøren. Kontakt os på forhånd ved særlige behov."
     },
     "more": {
       "zh": "继续探索冲绳",
@@ -279,7 +517,14 @@
       "en": "More to explore in Okinawa",
       "ja": "沖縄をもっと楽しむ",
       "ko": "오키나와 더 알아보기",
-      "th": "สำรวจโอกินาว่าเพิ่มเติม"
+      "th": "สำรวจโอกินาว่าเพิ่มเติม",
+      "de": "Mehr in Okinawa entdecken",
+      "fr": "Plus à découvrir à Okinawa",
+      "es": "Más para explorar en Okinawa",
+      "it": "Altro da esplorare a Okinawa",
+      "pt": "Mais para explorar em Okinawa",
+      "nl": "Meer te ontdekken in Okinawa",
+      "da": "Mere at udforske i Okinawa"
     },
     "fishing": {
       "zh": "海钓 · 了解出海活动 ↗",
@@ -287,7 +532,14 @@
       "en": "Fishing · Explore sea trips ↗",
       "ja": "釣り・海の体験を見る ↗",
       "ko": "바다낚시 · 해양 체험 보기 ↗",
-      "th": "ตกปลา · ดูกิจกรรมทางทะเล ↗"
+      "th": "ตกปลา · ดูกิจกรรมทางทะเล ↗",
+      "de": "Angeln · Ausflüge aufs Meer entdecken ↗",
+      "fr": "Pêche · Découvrez les sorties en mer ↗",
+      "es": "Pesca · Explore las salidas al mar ↗",
+      "it": "Pesca · Esplorate le uscite in mare ↗",
+      "pt": "Pesca · Explore as saídas para o mar ↗",
+      "nl": "Vissen · Ontdek tochten op zee ↗",
+      "da": "Fiskeri · Se ture til havs ↗"
     },
     "snorkel": {
       "zh": "浮潜 · 了解海上体验 ↗",
@@ -295,7 +547,14 @@
       "en": "Snorkeling · Explore the sea ↗",
       "ja": "シュノーケリング・海を楽しむ ↗",
       "ko": "스노클링 · 바다 체험 보기 ↗",
-      "th": "ดำน้ำตื้น · สำรวจทะเล ↗"
+      "th": "ดำน้ำตื้น · สำรวจทะเล ↗",
+      "de": "Schnorcheln · Das Meer entdecken ↗",
+      "fr": "Snorkeling · Découvrez la mer ↗",
+      "es": "Snorkel · Explore el mar ↗",
+      "it": "Snorkeling · Esplorate il mare ↗",
+      "pt": "Snorkeling · Explore o mar ↗",
+      "nl": "Snorkelen · Ontdek de zee ↗",
+      "da": "Snorkling · Oplev havet ↗"
     },
     "kiso": {
       "zh": "日语 · 了解学习内容 ↗",
@@ -303,7 +562,14 @@
       "en": "Japanese · Explore learning ↗",
       "ja": "日本語・学習コンテンツを見る ↗",
       "ko": "일본어 · 학습 콘텐츠 보기 ↗",
-      "th": "ภาษาญี่ปุ่น · ดูเนื้อหาการเรียน ↗"
+      "th": "ภาษาญี่ปุ่น · ดูเนื้อหาการเรียน ↗",
+      "de": "Japanisch · Lerninhalte entdecken ↗",
+      "fr": "Japonais · Découvrez l'apprentissage ↗",
+      "es": "Japonés · Descubra los contenidos de aprendizaje ↗",
+      "it": "Giapponese · Scoprite i contenuti per imparare ↗",
+      "pt": "Japonês · Descubra conteúdos de aprendizagem ↗",
+      "nl": "Japans · Ontdek leerinhoud ↗",
+      "da": "Japansk · Se læringsindhold ↗"
     }
   }
 }

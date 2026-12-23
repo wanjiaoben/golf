@@ -19,7 +19,7 @@ for route,headline,intro in [('', 'headline','intro'),('courses','courses','cour
  for name,jname,location,url in [('Palm Hills Golf Resort Club','パームヒルズゴルフリゾートクラブ','south','https://reserve.accordiagolf.com/golfCourse/okinawa/palmhills/detail'),('Belle Beach Golf Club','ベルビーチゴルフクラブ','north','https://www.belle-co.com/belbeach/')]:
   cards+=f'<article class="course-card"><div class="content">{text(location,"p","class=eyebrow")}<h3>{name}</h3><p lang="ja">{jname}</p>{text("official","a",f"href={url} target=_blank rel=noopener class=btn")}</div></article>'
  checks=''.join(f'<article class="feature-card"><div class="content">{text(k,"h3")}{text(k+"Text","p")}</div></article>' for k in ['dates','gear','confirm'])
- languages=''.join(f'<option value="{l}">{name}</option>' for l,name in zip(['en','zh','zh-tw','ja','ko','th'],['English','简体中文','繁體中文','日本語','한국어','ภาษาไทย']))
+ languages=''.join(f'<option value="{l}">{name}</option>' for l,name in zip(['en','zh','zh-tw','ja','ko','th','de','fr','es','it','pt','nl','da'],['English','简体中文','繁體中文','日本語','한국어','ภาษาไทย','Deutsch','Français','Español','Italiano','Português','Nederlands','Dansk']))
  htmlout=f'''<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><style>html{{background:#fff}} [data-en]{{overflow-wrap:break-word}}</style>
@@ -39,7 +39,7 @@ for route,headline,intro in [('', 'headline','intro'),('courses','courses','cour
 <section class="section" id="contact"><div class="container contact-band"><div>{text('contactTitle','h2')}{text('contactText','p')}</div><div class="contact-actions"><a class="btn btn-light" href="https://wa.me/817089523968" target="_blank" rel="noopener">WhatsApp<br>+81 70-8952-3968</a><a class="btn btn-outline" href="mailto:info@nice.okinawa">info@nice.okinawa</a></div></div><div class="container travel-note">{text('insurance','p')}</div></section>
 <section class="section alt"><div class="container"><div class="section-head">{text('more','h2')}</div><div class="card-grid">{''.join(text(k,'a',f'href=https://{k}.nice.okinawa/ target=_blank rel=noopener class="feature-card cross-link"') for k in ['fishing','snorkel','kiso'])}</div></div></section>
 </main><footer class="site-footer"><div class="footer-inner"><div><strong>golf.nice.okinawa</strong><br>CATALINA JAPAN K.K.</div><div class="footer-links">{link('home',pre+'index.html')}{link('contact','#contact')}</div></div></footer>
-<div class="nice-screenshot-mark">golf.nice.okinawa/{route+'/' if route else ''} · v2026.12.11</div>
+<div class="nice-screenshot-mark">golf.nice.okinawa/{route+'/' if route else ''} · v2026.12.23</div>
 <script type="module" src="{pre}assets/site.js"></script>
 <script src="https://analytics.nice.okinawa/beacon.js" data-site="golf" defer></script>
 </body></html>'''
