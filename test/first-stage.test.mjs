@@ -61,3 +61,10 @@ test('all thirteen locales are complete; no placeholder, fake purchase or WeChat
   for(const match of html.matchAll(/<[^>]+data-en="[^>]+>/g)) for(const attr of ['zh','zhtw','en','ja','ko','th','de','fr','es','it','pt','nl','da']) assert.match(match[0],new RegExp('data-'+attr+'="[^"]+"'));
  }
 });
+test('the service block is on the home page only, between preparation and contact, without prices', () => {
+ const keys=['servicesTitle','serviceBooking','servicePlayAlong','serviceCoach','servicesContact'];
+ const home=fs.readFileSync(new URL('index.html',root),'utf8');
+ assert.ok(home.indexOf('id="services"')>home.indexOf('id="courses"') && home.indexOf('id="services"')<home.indexOf('id="contact"'));
+ for(const k of keys){assert.ok(home.includes(data.strings[k].en.replaceAll("'",'&#x27;')),k); for(const l of data.locales) assert.doesNotMatch(data.strings[k][l],/[¥$€]|\d/,`${k}:${l}`);}
+ for(const r of routes.slice(1)) assert.doesNotMatch(fs.readFileSync(new URL(r+'index.html',root),'utf8'),/id="services"/);
+});
