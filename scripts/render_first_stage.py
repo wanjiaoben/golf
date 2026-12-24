@@ -21,7 +21,7 @@ for route,headline,intro in [('', 'headline','intro'),('courses','courses','cour
  checks=''.join(f'<article class="feature-card"><div class="content">{text(k,"h3")}{text(k+"Text","p")}</div></article>' for k in ['dates','gear','confirm'])
  services='' if route else f'''<section class="section" id="services"><div class="container"><div class="section-head">{text('servicesTitle','h2')}</div><div class="card-grid">{''.join(f'<article class="feature-card"><div class="content">{text(k,"p")}</div></article>' for k in ['serviceBooking','servicePlayAlong','serviceCoach'])}</div>{text('servicesContact','p','class="services-note"')}</div></section>
 '''
- guide='' if route else f'''<section class="section" id="guide"><div class="container"><div class="section-head"><h2>{link('tpTitle','through-play/index.html')}</h2></div></div></section>
+ guide='' if route else f'''<section class="section" id="guide"><div class="container"><div class="section-head"><h2>{link('tpTitle','through-play/index.html')}</h2><p>{link('newsDaikin2027','https://nice.okinawa/en/news/daikin-orchid-ladies-okinawa-2027/')}</p></div></div></section>
 '''
  languages=''.join(f'<option value="{l}">{name}</option>' for l,name in zip(['en','zh','zh-tw','ja','ko','th','de','fr','es','it','pt','nl','da'],['English','简体中文','繁體中文','日本語','한국어','ภาษาไทย','Deutsch','Français','Español','Italiano','Português','Nederlands','Dansk']))
  htmlout=f'''<!doctype html>

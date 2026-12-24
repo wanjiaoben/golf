@@ -17,3 +17,5 @@ T0707-14 WAN 宪法 v1.6 已同步到 CLAUDE.md，FREEZE.md 冻结区同步到�
 - Muse-1223-GOLF1（2026-12-23）：首页加「不只是订场」服务块（代约球场、陪打、联系职业教练），13 语照已互查译稿，无价格；其他五页不变。付费学习、收钱、预授权三项零影响（旅游静态内容）。
 
 - Muse-1224-GOLF2（2026-12-24）：新增 /through-play/ 短文页（冲绳 18 洞一口气打完），13 语照已互查译稿逐字上，4 个官网出处保留，无价格，联系方式只有 WhatsApp 和 info@nice.okinawa；首页服务块下加一条入口链接。其他五页不变。付费学习、收钱、预授权三项零影响（旅游静态内容）。
+
+BR-2026-123 — 2026-12-24: one small link under the guide block on the home page to the Daikin Orchid Ladies 2027 article on nice.okinawa. zh/zh-tw/en/ja titles are the reviewed ones; the other nine languages show the English title. Rollback: revert this commit.
