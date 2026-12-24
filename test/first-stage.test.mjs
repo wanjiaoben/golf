@@ -68,3 +68,12 @@ test('the service block is on the home page only, between preparation and contac
  for(const k of keys){assert.ok(home.includes(data.strings[k].en.replaceAll("'",'&#x27;')),k); for(const l of data.locales) assert.doesNotMatch(data.strings[k][l],/[¥$€]|\d/,`${k}:${l}`);}
  for(const r of routes.slice(1)) assert.doesNotMatch(fs.readFileSync(new URL(r+'index.html',root),'utf8'),/id="services"/);
 });
+test('Muse-1224-GOLF2 through-play article: thirteen languages, four official sources, contact only, linked from home', () => {
+ const html=fs.readFileSync(new URL('through-play/index.html',root),'utf8');
+ for (const k of ['tpTitle','tp1','tp10','tpSourcesHead','tpSource1','tpSource4','tpNote']) for (const l of data.locales) assert.ok(data.strings[k]?.[l]?.trim(),`${k}:${l}`);
+ for (const u of ['accordiagolf.com/special/throughplay/','hoshinoresorts.com/en/hotels/risonarekohamajima/sp/golf/','shigira.com/en/golf','accordiagolf.com/en/grand/southernlinks/information.php']) assert.ok(html.includes(u),u);
+ assert.match(html,/href="https:\/\/wa.me\/817089523968"/);
+ assert.match(html,/href="mailto:info@nice.okinawa"/);
+ assert.doesNotMatch(html,/[¥￥]|\bJPY\b|円|weixin:|wechat|placeholder/i);
+ assert.match(fs.readFileSync(new URL('index.html',root),'utf8'),/href="through-play\/index.html"/);
+});
