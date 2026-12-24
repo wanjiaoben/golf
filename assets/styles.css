@@ -641,3 +641,6 @@ section[id] { scroll-margin-top: 85px; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .btn { transition:none; } }
 .services-note { margin-top: 20px; }
+.article { max-width: 760px; }
+.article p, .article li { line-height: 1.8; margin: 0 0 14px; overflow-wrap: anywhere; }
+.article .sources { list-style: none; padding-left: 0; }
