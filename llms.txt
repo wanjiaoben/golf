@@ -1,0 +1,15 @@
+# Okinawa Golf Guide
+
+Okinawa Golf Guide (golf.nice.okinawa) is a NICE Okinawa site for visitors planning a golf trip to Okinawa. Explore official course websites and plan your dates, group size and transport. Contact us by WhatsApp or email if you need help.
+
+Core pages:
+- https://golf.nice.okinawa/ — Your Okinawa golf trip starts here
+- https://golf.nice.okinawa/courses/ — Courses
+- https://golf.nice.okinawa/lessons/ — Lessons
+- https://golf.nice.okinawa/practice/ — Practice
+- https://golf.nice.okinawa/shops/ — Equipment
+- https://golf.nice.okinawa/short-course/ — Short courses
+- https://golf.nice.okinawa/through-play/ — Golf in Japan: Why 18 Holes in Okinawa Are Played Straight Through
+
+Contact: info@nice.okinawa, WhatsApp https://wa.me/817089523968
+Sitemap: https://golf.nice.okinawa/sitemap.xml
